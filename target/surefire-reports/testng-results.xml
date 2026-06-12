@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-11T12:38:45 IST" name="Surefire suite" finished-at="2026-06-11T12:39:56 IST" duration-ms="70812">
+    <groups>
+    </groups>
+    <test started-at="2026-06-11T12:38:45 IST" name="Surefire test" finished-at="2026-06-11T12:39:56 IST" duration-ms="70812">
+      <class name="com.BookTicket.testCases.Testcases">
+        <test-method is-config="true" signature="launchchromebrowser()[pri:0, instance:com.BookTicket.testCases.Testcases@7f010382]" started-at="2026-06-11T12:38:45 IST" name="launchchromebrowser" finished-at="2026-06-11T12:38:49 IST" duration-ms="3544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchchromebrowser -->
+        <test-method signature="searchflighttickets()[pri:0, instance:com.BookTicket.testCases.Testcases@7f010382]" started-at="2026-06-11T12:38:49 IST" name="searchflighttickets" finished-at="2026-06-11T12:39:56 IST" duration-ms="67125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchflighttickets -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.BookTicket.testCases.Testcases@7f010382]" started-at="2026-06-11T12:39:56 IST" name="closeBrowser" finished-at="2026-06-11T12:39:56 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.BookTicket.testCases.Testcases -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
